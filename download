@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-*.qm
-*.zip
-help/build/
-.coverage
-htmlcov/
